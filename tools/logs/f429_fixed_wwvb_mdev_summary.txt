@@ -1,0 +1,26 @@
+=== f429_fixed_wwvb.log ===
+Total Parsed Seconds   : 1744 s (0.48 hr)
+SYNC_LOCK Coverage     : 1239 s (71.0%)
+EXT_HOLD Coverage      : 0 s (0.0%)
+Signal-Fade HOLD       : 0 s (0.0%)
+Carrier-Locked (S+E)   : 1239 s (71.0%)
+Total LOCK=1 Coverage  : 1239 s (71.0%)
+Longest Contiguous Run : 1239 s (20.6 min, SYNC_LOCK + EXT_HOLD, SEQ 284..1522)
+BIN Range (min..max)   : 14 .. 23
+Mean NCO Offset        : +4.22002 Hz (+70.33 ppm -> +253.2 ms/hr uncompensated)
+NCO Quantization LSB   : 1e-05 Hz (0.17 ppb/LSB)
+Linear Drift Rate      : -428.38 ppb/hr (-1.542 ms/hr^2)
+SNR (min/med/max)      : 14.0 / 15.4 / 17.2 dB
+PHI RMS Jitter (mod180): 3.22 deg
+Note: NCO is the Costas PLL integrator (Kp=0.004, Ki=1e-5 @ 100 Hz, poles ~2.6s & ~61s); tau < 30s is PLL-filtered.
+
+ Tau (s) |         ADEV |         MDEV
+--------------------------------------
+       1 |    9.262e-10 |    9.262e-10
+       2 |    1.659e-09 |    1.621e-09
+       5 |    3.339e-09 |    3.048e-09
+      10 |    3.979e-09 |    3.187e-09
+      19 |    4.431e-09 |    4.139e-09
+      51 |    8.770e-09 |    8.267e-09
+      94 |    1.330e-08 |    1.251e-08
+     197 |    2.351e-08 |    2.102e-08

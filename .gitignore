@@ -1,0 +1,37 @@
+# Build outputs (PlatformIO & STM32CubeIDE)
+.pio/
+Debug/
+Release/
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+
+# IDE & Editor metadata
+.vscode/
+.settings/
+.metadata/
+*.launch
+
+# Python & generated analysis artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*_mdev_results.csv
+*_mdev_summary.txt
+!tools/logs/*_mdev_results.csv
+!tools/logs/*_mdev_summary.txt
+
+# Large SDR I/Q captures (host via GitHub Releases)
+tools/data/*.wav
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+=== esp32_fixed_wwvb.log ===
+Total Parsed Seconds   : 865 s (0.24 hr)
+SYNC_LOCK Coverage     : 865 s (100.0%)
+EXT_HOLD Coverage      : 0 s (0.0%)
+Signal-Fade HOLD       : 0 s (0.0%)
+Carrier-Locked (S+E)   : 865 s (100.0%)
+Total LOCK=1 Coverage  : 865 s (100.0%)
+Longest Contiguous Run : 865 s (14.4 min, SYNC_LOCK + EXT_HOLD, SEQ 233..1097)
+BIN Range (min..max)   : 56 .. 59
+Mean NCO Offset        : +1.59526 Hz (+26.59 ppm -> +95.7 ms/hr uncompensated)
+NCO Quantization LSB   : 1e-05 Hz (0.17 ppb/LSB)
+Linear Drift Rate      : -661.77 ppb/hr (-2.382 ms/hr^2)
+SNR (min/med/max)      : 9.8 / 12.3 / 13.8 dB
+PHI RMS Jitter (mod180): 4.86 deg
+Note: NCO is the Costas PLL integrator (Kp=0.004, Ki=1e-5 @ 100 Hz, poles ~2.6s & ~61s); tau < 30s is PLL-filtered.
+
+ Tau (s) |         ADEV |         MDEV
+--------------------------------------
+       1 |    8.052e-10 |    8.052e-10
+       2 |    1.003e-09 |    9.202e-10
+       5 |    1.553e-09 |    1.425e-09
+      10 |    2.369e-09 |    2.254e-09
+      20 |    4.035e-09 |    3.852e-09
+      50 |    8.671e-09 |    8.469e-09
+     101 |    1.560e-08 |    1.497e-08
+     203 |    2.762e-08 |    2.546e-08
